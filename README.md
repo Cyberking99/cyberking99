@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58a6ff&height=220&section=header&text=Kefas%20Kingsley&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20%26%20Protocol%20Engineer%20%7C%20Systems%20%26%20Web3%20%7C%20Open%20Source&descSize=16&descAlignY=55&descColor=8b949e&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58a6ff&height=220&section=header&text=Kefas%20Kingsley&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%7C%20Blockchain%20Protocols%20%7C%20Systems%20%7C%20Open%20Source&descSize=16&descAlignY=55&animation=fadeIn" width="100%" />
 
 <!-- Typing SVG -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=640&lines=Building+Ethereum+consensus+%26+Web3+infra+%E2%9B%93%EF%B8%8F;Go+%7C+Rust+%7C+Solidity+%7C+TypeScript+%F0%9F%94%A7;6%2B+years+shipping+production+systems+%F0%9F%9A%80;Open+source+protocol+contributor+%E2%9C%A8" alt="Typing SVG" />
