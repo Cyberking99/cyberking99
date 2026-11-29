@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58a6ff&height=220&section=header&text=Kefas%20Kingsley&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%7C%20Blockchain%20Developer%20%7C%20Open%20Source%20Contributor&descSize=16&descAlignY=55&descColor=8b949e&animation=fadeIn" width="100%" />
 
 <!-- Typing SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Building+the+decentralized+future+%F0%9F%8C%90;6%2B+years+of+software+engineering+%F0%9F%9A%80;Blockchain+%7C+Systems+%7C+Full+Stack+%F0%9F%94%A7;Open+source+contributor+%26+builder+%E2%9C%A8" alt="Typing SVG" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Building+the+decentralized+future+%F0%9F%8C%90;6%2B+years+of+software+engineering+%F0%9F%9A%80;Blockchain+%7C+Systems+%7C+Full+Stack+%F0%9F%94%A7;Open+source+contributor+%26+builder+%E2%9C%A8" alt="Typing SVG" />
 
 </div>
 
@@ -16,7 +16,6 @@ I am a **Software Engineer** with **6+ years** of experience building production
 - 🌍 &nbsp;Based in **Jos, Nigeria**
 - 🔭 &nbsp;Currently working on **blockchain protocol development** and **post-quantum cryptography**
 - 🧠 &nbsp;Exploring **Rust**, **Go**, and **low-level systems design**
-- 🌐 &nbsp;Portfolio: **[devkc.com.ng](https://devkc.com.ng)**
 - 📫 &nbsp;Reach me at **[kefasiceking@gmail.com](mailto:kefasiceking@gmail.com)**
 
 ---
@@ -48,9 +47,9 @@ I am a **Software Engineer** with **6+ years** of experience building production
 **Blockchain & Web3**
 
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Starknet](https://img.shields.io/badge/Starknet-EC796B?style=for-the-badge&logo=starknet&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black)
-![Foundry](https://img.shields.io/badge/Foundry-3C3C3D?style=for-the-badge&logoColor=white)
+![Starknet](https://img.shields.io/badge/Starknet-EC796B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyTDE0LjggOS4yTDIyIDEyTDE0LjggMTQuOEwxMiAyMkw5LjIgMTQuOEwyIDEyTDkuMiA5LjJaIi8%2BPC9zdmc%2B&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iYmxhY2siPjxwYXRoIGQ9Ik0xMiAzYTggOCAwIDAgMC04IDh2NEgydjNoMjB2LTNoLTJ2LTRhOCA4IDAgMCAwLTgtOHptLTEgMi4xVjEzaDJWNS4xQTYgNiAwIDAgMSAxOCAxMXY0SDZ2LTRhNiA2IDAgMCAxIDUtNS45eiIvPjwvc3ZnPg%3D%3D&logoColor=black)
+![Foundry](https://img.shields.io/badge/Foundry-3C3C3D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDhoNVY2aDE1djRjMCAyLjgtMi4yIDUtNSA1aC0ybDIgNGgzdjJINHYtMmgzbDItNEg3Yy0yLjggMC01LTIuMi01LTVWOHoiLz48L3N2Zz4%3D&logoColor=white)
 
 **Databases & Infrastructure**
 
@@ -80,10 +79,10 @@ Decentralized task marketplace built on the blockchain. Enables trustless micro-
 </td>
 <td width="50%" valign="top">
 
-### 🎫 [TicketDen](https://github.com/Cyberking99/TicketDen)
-Decentralized event management & NFT ticketing platform on Lisk. Transparent ticket sales with NFT-based tickets.
+### ⛓️ [gean](https://github.com/geanlabs/gean)
+Lean consensus client for Ethereum node operators. Core contributor building post-quantum Ethereum consensus infrastructure.
 
-`Solidity` `NFT` `Lisk`
+`Go` `Ethereum` `Consensus`
 
 </td>
 </tr>
@@ -132,22 +131,24 @@ Implementation of an optimistic rollup for Layer 2 scaling solutions.
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Cyberking99&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&cache_seconds=86400" width="49%" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com/?user=Cyberking99&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="49%" alt="GitHub Streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/github-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/github-stats.svg" />
+  <img width="49%" alt="GitHub Stats" src="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/github-stats-dark.svg" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Cyberking99&theme=github-dark-blue&hide_border=false&border=30363d&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Cyberking99&theme=default&hide_border=false&border=d0d7de&background=ffffff&stroke=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da" />
+  <img width="49%" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=Cyberking99&theme=github-dark-blue&hide_border=false&border=30363d&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
+</picture>
 
 <br/>
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Cyberking99&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8&cache_seconds=86400" width="40%" alt="Top Languages" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy-tawny.vercel.app/?username=Cyberking99&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/top-langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/top-langs.svg" />
+  <img width="49%" alt="Top Languages" src="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/top-langs-dark.svg" />
+</picture>
 
 </div>
 
@@ -158,9 +159,9 @@ Implementation of an optimistic rollup for Layer 2 scaling solutions.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cyberking99/Cyberking99/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cyberking99/Cyberking99/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Cyberking99/Cyberking99/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Cyberking99/cyberking99/output/github-snake-dark.svg" />
 </picture>
 
 </div>
@@ -174,7 +175,6 @@ Implementation of an optimistic rollup for Layer 2 scaling solutions.
 [![X](https://img.shields.io/badge/@0xkingkc-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/0xkingkc)
 [![GitHub](https://img.shields.io/badge/Cyberking99-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cyberking99)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kefasiceking@gmail.com)
-[![Portfolio](https://img.shields.io/badge/devkc.com.ng-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://devkc.com.ng)
 [![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/Cyberking99)
 
 </div>

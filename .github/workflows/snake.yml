@@ -1,9 +1,18 @@
-name: Generate Snake Animation
+name: Generate Profile Assets
 
 on:
   schedule:
     - cron: "0 */12 * * *" # Runs every 12 hours
+  push:
+    branches:
+      - master
+    paths:
+      - ".github/workflows/snake.yml"
+      - ".github/scripts/generate_stats.py"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -19,6 +28,13 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Generate GitHub Stats SVGs
+        run: python3 .github/scripts/generate_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Cyberking99
+          OUTPUT_DIR: dist
 
       - name: Deploy to output branch
         uses: crazy-max/ghaction-github-pages@v4
